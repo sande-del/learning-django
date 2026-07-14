@@ -1,0 +1,17 @@
+
+{% extends 'base.html'%}
+
+{% block title %}
+ Home page
+{% endblock %}
+
+{% block content %}
+<h1> Welcome {{username}}</h1> 
+<h2>Students List</h2>
+<ul>
+    {% for student in students %}
+     <li>{{student}}</li>
+     {% endfor %}
+</ul>
+{% endblock %}
+

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bike List</title>
+</head>
+<body>
+
+<h1>All Bikes</h1>
+
+<ul>
+  {% for bike in bikes %}
+    <li>{{ bike.name }} - {{ bike.speed }}</li>
+  {% empty %}
+    <li>No bikes available</li>
+  {% endfor %}
+</ul>
+
+</body>
+</html>
